@@ -1,0 +1,21 @@
+# Ignore everything by default; this repo only tracks the analysis code,
+# generated results, and the final report -- not raw source data,
+# lecture PDFs, third-party research, or course documents.
+*
+
+# But do track directories so git can walk into them if ever needed
+!*/
+
+# Allowlist: analysis scripts
+!amore_*.py
+!build_amore_data.py
+
+# Allowlist: generated result artifacts
+!amore_*.csv
+!amore_*.png
+
+# Allowlist: final report
+!report_final_en.md
+
+# Allowlist: this file itself
+!.gitignore

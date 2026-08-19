@@ -1,0 +1,2 @@
+﻿Amorepacific_Winsorized_ROE,Amorepacific_Winsorized_PB,Predicted_PB,Residual,RMSE,Adj_R2,N_peers,Regression_Based_Judgment,Note
+0.037602372154717394,1.27009,1.5566989915407905,-0.28660899154079056,1.216958171901357,0.4948335558697018,12,Roughly fairly valued relative to ROE,"APR excluded from regression peer set 2026-08 -- it is analyzed separately as a dedicated brand-premium case study in Section 3, and including it (winsorized PB~13.3) inflated RMSE from 1.22 to 2.58 without materially changing the fit (AdjR2 0.495 vs 0.461)."
