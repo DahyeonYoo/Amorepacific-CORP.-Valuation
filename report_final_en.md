@@ -1,5 +1,7 @@
 # Valuation
 
+We value Amorepacific through three lenses: absolute valuation (DDM/FCFE/FCFF) against the company's own five-year trailing fundamentals, relative valuation against 25 peers facing the same industry conditions, and a brand-equity comparison against APR that isolates what the market pays for brand power specifically. Each subsection answers a different question, and where their conclusions diverge turns out to matter as much as where they agree.
+
 ## (1) Absolute Valuation (DDM / FCFE / FCFF)
 
 All three models use a one-stage (stable-growth) framework, holding Amorepacific's five-year historical averages constant going forward. This is the methodology the assignment requires. Cost of equity comes from CAPM. Beta relevers Damodaran's global unlevered beta for the Household Products industry to Amorepacific's own controlling-interest debt ratio, then applies Korea's equity risk premium. WACC combines this cost of equity with an after-tax cost of debt, derived by mapping the CP A1 credit rating to a synthetic-rating spread table. None of the three models assumes growth externally; each derives it endogenously. The equity-value models apply ROE × retention ratio; FCFF applies ROC × reinvestment rate.
@@ -92,6 +94,10 @@ The DDM, FCFE, and FCFF models show the current price running ahead of past fund
 # Investment Risks
 
 This section covers three risks to the investment thesis in Valuation above, spanning operations, finance, and industry-wide conditions. First, identifying the Dog division and assessing the case for its sale. Second, capital allocation and reinvestment discipline. Third, qualitative industry and macro risk drawn from five years of the company's own disclosures.
+
+Before turning to portfolio risk, it helps to see how Amorepacific's 21 in-house brands sit relative to each other. We map each brand on two axes: average retail price (log scale, premium versus entry) and a channel score built from where each brand distributes, from classic channels like department stores and door-to-door sales on one end to progressive channels like Olive Young, Sephora, and cross-border e-commerce on the other. The resulting spread, from Sulwhasoo's department-store prestige positioning to entry-price mass brands sold through Daiso, is the portfolio this section's risk questions apply to.
+
+![Brand portfolio positioning map](amore_brand_map.png)
 
 ## (1) Operational Risk: Portfolio Structure and the Case for Divesting Greater China
 
