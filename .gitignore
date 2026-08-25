@@ -14,8 +14,9 @@
 !amore_*.csv
 !amore_*.png
 
-# Allowlist: final report
+# Allowlist: final report and slide deck source tables
 !report_final_en.md
+!slide_data_tables.md
 
 # Allowlist: this file itself
 !.gitignore
