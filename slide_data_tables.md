@@ -124,6 +124,12 @@ assumes no margin recovery.
 | Other Asia | +21.2% | 12.3% | Star |
 | Western (Americas+EMEA) | +60.5% | 20.5% | Star |
 
+**Table 6 caption**: Three segments fall into the Dog quadrant but only
+Greater China can actually be sold. Premium and Daily Beauty are price tiers
+spanning brands under separate legal entities, not tradable as one unit.
+Greater China runs as its own regional business with its own stores and
+distribution, and its decline is the steepest of the three.
+
 **Table 7, sale price comps**
 
 | Comp | EV/Sales | Implied EV (KRW bn) |
@@ -132,6 +138,19 @@ assumes no margin recovery.
 | Yatsen | 0.64x | 325.5 |
 | LG H&H | 0.67x | 340.9 |
 | Average | 0.61x | 310.7 |
+
+**Table 7 caption (updated with cited evidence)**: These three carry
+documented China exposure right now, not just a low multiple. Nu Skin's
+mainland China revenue fell 24.5% in Q3 2024 and 21.1% in Q4. LG H&H, where
+China and duty free together make up 46% of beauty revenue, posted an 8.8%
+revenue decline and a 65.4% profit decline in Q2 2025, citing China weakness
+directly. Yatsen owns Perfect Diary and sells almost entirely to Chinese
+consumers by construction, so its exposure needs no separate proof. Their
+average multiple of 0.61x implies a sale price near W310.7bn. Among possible
+buyers, financial capacity barely differentiates them, so synergy decides the
+winner. Hillhouse Capital already owns Chinese beauty and retail platforms
+and can integrate Greater China's stores directly, giving it the strongest
+case to bid above the comp based price.
 
 **Table 8, FCFE bridge**
 
@@ -142,12 +161,19 @@ assumes no margin recovery.
 | + sale proceeds per share (+5,317) | 77,639 |
 | Gap to current price | -47.1% to -41.5% |
 
-**Caveat, must at minimum go in speaker notes (fix: missing from the earlier
-slide plan entirely)**: this bridge assumes no margin or spillover
-improvement, only the mechanical CapEx effect. Shiseido's 2021 sale of a
-similarly-sized, similarly-motivated division saw operating margin fall the
-following year, not rise, because COVID and reinvestment costs outweighed the
-structural benefit within one fiscal year. The same risk applies here.
+**Table 8 caption**: Removing Greater China's CapEx lifts FCFE from W232.7bn
+to W239.8bn and VPS from W70,185 to W72,322. Adding the sale proceeds per
+share brings the combined value to W77,639, narrowing the gap to the current
+price from 47.1% to 41.5%. This reflects only the mechanical CapEx effect.
+No margin recovery is assumed, since Shiseido's comparable sale saw margin
+fall, not rise, the following year.
+
+**Caveat, must at minimum go in speaker notes**: this bridge assumes no
+margin or spillover improvement, only the mechanical CapEx effect. Shiseido's
+2021 sale of a similarly-sized, similarly-motivated division saw operating
+margin fall the following year, not rise, because COVID and reinvestment
+costs outweighed the structural benefit within one fiscal year. The same
+risk applies here.
 
 **Reusable chart**: `amore_bcg_matrix.png` (can substitute for Table 6 if a
 scatter is preferred over a table).
